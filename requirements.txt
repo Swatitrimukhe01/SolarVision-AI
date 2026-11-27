@@ -1,0 +1,9 @@
+streamlit==1.67.0
+ultralytics==8.4.218
+torch
+torchvision
+google-genai
+reportlab
+pandas
+numpy
+Pillow
